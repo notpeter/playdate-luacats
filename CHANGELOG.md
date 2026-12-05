@@ -8,6 +8,8 @@ See also: [Panic Playdate SDK Changelog](https://sdk.play.date/changelog/)
 
 ## Unreleased
 
+## [v3.1.2-luacats1] - 2026-12-05
+
 - Fix return types for `playdate.timer.performAfterDelay` and `playdate.frameTimer.performAfterDelay`
   Thanks @t1miller
 - Add scraped documentation for `playdate.sound.lfo:setOffset()` and `playdate.sound.lfo:setScale()`
@@ -404,6 +406,7 @@ to `-luacats1` whenever Panic makes a new PlaydateSDK release.
 
 ##
 
+[v3.1.2-luacats1]: https://github.com/notpeter/playdate-luacats/compare/v3.1.0-luacats2...v3.1.2-luacats1
 [v3.1.0-luacats2]: https://github.com/notpeter/playdate-luacats/compare/v3.1.0-luacats1...v3.1.0-luacats2
 [v3.1.0-luacats1]: https://github.com/notpeter/playdate-luacats/compare/v3.0.3-luacats1...v3.1.0-luacats1
 [v3.0.3-luacats1]: https://github.com/notpeter/playdate-luacats/compare/v3.0.2-luacats2...v3.0.3-luacats1
