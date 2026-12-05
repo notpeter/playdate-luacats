@@ -8,6 +8,8 @@ See also: [Panic Playdate SDK Changelog](https://sdk.play.date/changelog/)
 
 ## Unreleased
 
+- Fix return types for `playdate.timer.performAfterDelay` and `playdate.frameTimer.performAfterDelay`
+  Thanks @t1miller
 - Add scraped documentation for `playdate.sound.lfo:setOffset()` and `playdate.sound.lfo:setScale()`
 - Remove obsolete `playdate.sound.signalvalue:setOffset()` and `playdate.sound.signalvalue:setScale()`
 
